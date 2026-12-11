@@ -12,6 +12,8 @@ These notes document the approach, important observations, attack paths, and def
 | **TryHackMe — Injectics** | Information disclosure, authentication SQL injection, stacked queries, database recovery behavior, SSTI, Twig, RCE | [Read the write-up](writeups/tryhackme-injectics.md) |
 | **Hack The Box — Unified** | Log4Shell (CVE-2021-44228), JNDI/LDAP callback validation, Tomcat `BeanFactory` gadget, unauthenticated MongoDB, hash overwrite instead of cracking, plaintext credentials, credential reuse, trust boundaries, credential lifecycle, defense in depth | [Read the write-up](writeups/htb-unified.md) |
 
+Short-form entries for boxes solved without a full write-up are in the [CTF log](CTF-Log.md): TryHackMe Support (six weak points chained from username guessing to command injection and RCE) and Hack The Box Unified.
+
 ## Skills demonstrated
 
 - Web application reconnaissance and endpoint analysis
